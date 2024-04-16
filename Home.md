@@ -1,4 +1,4 @@
-🥞 Asset database for 3D artists
+🥞 Asset database for 3D artists!
 
 ## Development
 
