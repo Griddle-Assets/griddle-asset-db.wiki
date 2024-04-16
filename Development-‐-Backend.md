@@ -13,7 +13,7 @@ Griddle's backend is an OpenAPI-enabled HTTP API written in python using FastAPI
 - `pipenv`
   - (`python -m pip install --user pipenv`)
 - Docker
-- (if on Unix system) 
+- (if on Unix system) [postgres libraries](https://packages.debian.org/unstable/libpq-dev)
 
 ### Initial setup
 
