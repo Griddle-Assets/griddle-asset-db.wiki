@@ -1,5 +1,3 @@
-# Griddle &mdash; Backend
-
 Griddle's backend is an OpenAPI-enabled HTTP API written in python using FastAPI.
 
 ## Development
