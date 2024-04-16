@@ -1,4 +1,4 @@
-Griddle is an Electron (+ Vite) application with React and TypeScript.
+Griddle's frontend is an Electron (+ Vite) application with React and TypeScript.
 
 ## Development
 
@@ -61,8 +61,8 @@ The project structure may seem strange if you're not used to Electron. [Here](ht
 
 Some key files:
 
-- [src/types/ipc.d.ts](../blob/master/frontend/src/types/ipc.d.ts) &mdash; here is where we define all inter-process communications, specifically requests the renderer can make with some response from the main process.
+- [src/types/ipc.d.ts](../blob/main/frontend/src/types/ipc.d.ts) &mdash; here is where we define all inter-process communications, specifically requests the renderer can make with some response from the main process.
 
-- [src/renderer/src/main.tsx](../blob/master/frontend/src/renderer/src/main.tsx) &mdash; this is where client-side routes are defined. If you're looking for a specific component, this is a good place to start to traverse the tree.
+- [src/renderer/src/main.tsx](../blob/main/frontend/src/renderer/src/main.tsx) &mdash; this is where client-side routes are defined. If you're looking for a specific component, this is a good place to start to traverse the tree.
 
-- [src/renderer/src/hooks](../blob/master/frontend/src/renderer/src/hooks/) &mdash; this folder contains hooks for real-time state management logic. Our hooks use a combination of Zustand, SWR, and the `fetchClient` from OpenAPI TS. Take a look at some existing ones for an idea of how this should work.
+- [src/renderer/src/hooks](../blob/main/frontend/src/renderer/src/hooks/) &mdash; this folder contains hooks for real-time state management logic. Our hooks use a combination of Zustand, SWR, and the `fetchClient` from OpenAPI TS. Take a look at some existing ones for an idea of how this should work.
