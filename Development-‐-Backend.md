@@ -55,7 +55,8 @@ Here are some key files to get started:
 
   - If updating routes, **make sure to sync them with the frontend**. See the [frontend README](../frontend/README.md#syncing-openapi-types) for how to do this.
 
-- [database/models.py](../blob/main/backend/database/models.py) for our database models.
+- [database/models.py](../blob/main/backend/database/models.py) for our database models. Make sure to do matching edits to the below file.
+  - [schemas/models.py](../blob/main/backend/schemas/models.py) are Pydantic models that the routes and CRUD logic will use.
 
 ### Migrations
 
