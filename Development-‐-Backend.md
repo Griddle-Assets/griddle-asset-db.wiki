@@ -47,6 +47,8 @@ We use a couple libraries to streamline the creation of our backend API.
 
 - [boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/index.html) to access S3 (or in our deployed case Cloudflare R2).
 
+- [sqladmin](https://github.com/aminalaee/sqladmin) to view the DB with a nice web GUI. Can be found at [localhost:8000/admin](http://localhost:8000/admin).
+
 Here are some key files to get started:
 
 - [routers/api_v1/assets.py](../blob/main/backend/routers/api_v1/assets.py) for routes that have to do with assets.
