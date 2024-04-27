@@ -35,6 +35,17 @@ To start a dev server, run:
 uvicorn main:app --reload
 ```
 
+#### Troubleshooting
+
+After the initial run of the commands above, you might encounter issues with dependency modules missing. Try running the commands below:
+(Make sure you are in virtualenv!)
+```
+pipenv requirements > requirements.txt
+pip install -r requirements.txt
+```
+
+If there're still erros with modules such as `uvicorn` and `bcrypt`, `pip install` these packages individually, and then try starting the server.
+
 ## Contributing
 
 We use a couple libraries to streamline the creation of our backend API.
